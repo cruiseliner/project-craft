@@ -1,0 +1,40 @@
+name: Build & Test ProjectCraft
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build:
+    name: Build & Verify Screenshot
+    runs-on: windows-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Set up Rust toolchain
+      uses: dtolnay/rust-toolchain@stable
+
+    - name: Rust Cache
+      uses: Swatinem/rust-cache@v2
+
+    - name: Cargo Check
+      run: cargo check --verbose
+
+    - name: Build ProjectCraft (Release)
+      run: cargo build --release --verbose
+
+    - name: Run Headless 120-frame Screenshot Test
+      run: cargo run --release -- --screenshot preview_github.png
+
+    - name: Upload Screenshot Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: project-screenshot
+        path: preview_github.png

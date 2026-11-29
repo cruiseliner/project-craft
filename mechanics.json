@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "daily time units",
+      "group": "scheduling",
+      "value": 14400,
+      "unit": "deciminutes",
+      "source": "function 0x140206f60"
+    },
+    {
+      "name": "work hours per day",
+      "group": "scheduling",
+      "value": 8.0,
+      "unit": "hours",
+      "source": "function 0x140206f60"
+    },
+    {
+      "name": "work days per week",
+      "group": "calendar",
+      "value": 5,
+      "unit": "days",
+      "source": "function 0x140207780"
+    },
+    {
+      "name": "default work start hour",
+      "group": "calendar",
+      "value": 8,
+      "unit": "hours",
+      "source": "function 0x1402074f4"
+    },
+    {
+      "name": "default work end hour",
+      "group": "calendar",
+      "value": 17,
+      "unit": "hours",
+      "source": "function 0x1402074f4"
+    },
+    {
+      "name": "default lunch duration",
+      "group": "calendar",
+      "value": 60,
+      "unit": "minutes",
+      "source": "function 0x1402074f4"
+    },
+    {
+      "name": "working minutes per day",
+      "group": "scheduling",
+      "value": 480,
+      "unit": "minutes",
+      "source": "function 0x140206f60"
+    },
+    {
+      "name": "dependency types count",
+      "group": "scheduling",
+      "value": 4,
+      "source": "function 0x140206f60"
+    },
+    {
+      "name": "dark mode supported",
+      "group": "ui",
+      "value": true,
+      "estimated": true
+    }
+  ]
+}
