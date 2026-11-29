@@ -2,5 +2,6 @@
 **/*.rs.bk
 *.png
 *.log
+*.mpp
 .DS_Store
 Thumbs.db
